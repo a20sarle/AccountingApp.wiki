@@ -1,4 +1,4 @@
-# Meeting [#]
+# Meeting [#] - template
 > Info
 > * Date: yyyy-mm-dd, hh.mm (UTC+2),
 > * Attendance: [names], 
