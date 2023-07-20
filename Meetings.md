@@ -1,13 +1,14 @@
 # Meeting [#] - template
 > Info
 > * Date: yyyy-mm-dd, hh.mm (UTC+2),
-> * Attendance: [names], 
-> * Next meeting: yyyy-mm-dd, hh.mm (UTC+2). About.
+> * Attendance: [names]. 
+> * Next meeting: [yyyy-mm-dd], [hh.mm] (UTC+2). [About].
 ***
 * Text
 * Text
 * Text
 
+***
 # Meeting 1
 > Info
 > * Date: 2023-07-05, 10.15 (UTC+2)
@@ -26,10 +27,30 @@
 ***
 # Meeting 2
 > Info
-> * Date: 2023-07-10, 10.15 (UTC+2)
-> * Attendance: 
-> * Next meeting:
+> * Date: 2023-07-20, 09.00 (UTC+2) (raincheck from 2023-07-10, 10.15)
+> * Attendance: Saman Ul Haq, Sara Leth, Isak Abram and Anna Bergström.
+> * Next meeting: [date?], [time?] (UTC+2), let Algot set the date and time.
+>   1. What are the most used parts of VISMA and what workflows should we be focusing on? Eg. pay invoices? 
+>   2. Plan a strategy to find suitable participants (who have somewhat knowledge about the workflows in VISMA).
+>   3. Access "Visma Administration" and "Visma Bokslut" and take screenshots.
+> * ❗ Blocks continuations with "Introduction to Visma and setting the first basic requirements". Question to be answered: What are the most used parts of VISMA and what workflows should we be focusing on? Eg. pay invoices? Ask Algot.
+***
+* Issues finding the correct programs "Visma Administration" and "Visma Bokslut". Tested rooms in house D.
+* Watched video about Visma Administration 2000 Utbildning - [Företagstermometern] through Canvas. Videos does not help much to understand the system. In need to understand what flows are the most important and which processes we should focus on.
+* We could not "Introduction to Visma and setting the first basic requirements" as intended because of block in access of VISMA and lack of knowledge about the most common workflows used in VISMA.
+* Questions occurred / ToDo: 
+  1. What are the most used parts of VISMA and what workflows should we be focusing on? Eg. pay invoices? 
+  2. Plan a strategy to find suitable participants (who have somewhat knowledge about the workflows in VISMA).
+  3. Access "Visma Administration" and "Visma Bokslut" and take screenshots.
+
+***
+# Meeting 3
+> Info
+> * Date: yyyy-mm-dd, hh.mm (UTC+2),
+> * Attendance: [names]
+> * Next meeting: [yyyy-mm-dd], [hh.mm] (UTC+2). [About].
 ***
 * Text
 * Text
 * Text
+
